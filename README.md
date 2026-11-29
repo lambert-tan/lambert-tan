@@ -29,7 +29,7 @@ I’m building it with **React Native, Expo and TypeScript**. On the High Park r
 
 ### 📈 Testing a quarterly stock-picking strategy
 
-For a graduate project at Queen’s, I compared three models that ranked stocks in technology, industrials and energy. Each quarter, we put equal amounts into the random forest’s top 30 picks. Over 67 quarters, those picks returned **15.3% a year before trading costs**, against **13.0%** for holding every eligible stock in equal amounts. What gave me pause was how small the margin became once we accounted for trading. At an assumed cost of 0.5% per dollar traded, the annual advantage fell to 0.3 percentage points. I’d want to see that edge hold up in live testing before recommending the strategy to clients.
+At Queen’s, I compared three ways to rank stocks in technology, industrials and energy. The random forest’s top 30 picks returned **15.3% a year before costs**, versus **13.0%** for holding the whole stock pool at equal weights. The quarterly trades changed how I read that result. Average one-way turnover was 51.5% for the model and 5.7% for the benchmark. At 25 basis points per dollar traded, the annual lead fell to 1.29 percentage points. At 50 basis points, just 0.29 points remained.
 
 [Project and results](https://github.com/lambert-tan/factor-investing-backtest) · [Research notebook](https://github.com/lambert-tan/factor-investing-backtest/blob/main/research.ipynb)
 
