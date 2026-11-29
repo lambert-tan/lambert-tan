@@ -27,6 +27,12 @@ Sometimes I have twenty minutes for a walk and want to see a different part of T
 
 I’m building it with **React Native, Expo and TypeScript**. On the High Park route, the app checks two GPS readings near the destination before revealing it, so a stray reading won’t spoil the surprise. I’m also designing the community side around what happens after a walk, when you can share a discovery and hear from other people who’ve been there.
 
+### 📈 Testing a quarterly stock-picking strategy
+
+For a graduate project at Queen’s, I compared three models that ranked stocks in technology, industrials and energy. Each quarter, we put equal amounts into the random forest’s top 30 picks. Over 67 quarters, those picks returned **15.3% a year before trading costs**, against **13.0%** for holding every eligible stock in equal amounts. What gave me pause was how small the margin became once we accounted for trading. At an assumed cost of 0.5% per dollar traded, the annual advantage fell to 0.3 percentage points. I’d want to see that edge hold up in live testing before recommending the strategy to clients.
+
+[Project and results](https://github.com/lambert-tan/factor-investing-backtest) · [Research notebook](https://github.com/lambert-tan/factor-investing-backtest/blob/main/research.ipynb)
+
 ### 🛒 Prioritizing customer follow-up at Olist
 
 If a service team can review one in ten orders, when should it choose them? I built an order-level dataset from eight source tables and compared two rankings on the same held-out orders. At placement, the highest-risk 1,917 orders included **567** that received a one- or two-star review. At delivery, the same number of review slots identified **1,071**. Waiting gives the team a better-targeted list, but less time to resolve a problem before the customer experiences it.
