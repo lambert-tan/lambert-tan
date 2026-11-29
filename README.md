@@ -13,9 +13,11 @@ Outside my analytics work, I’m building [CanadaGo](#canadago), a mobile app fo
 | Skill | How I use it | Work sample |
 |---|---|---|
 | SQL and data quality | Aggregate items and payments before joining them to orders, so a basket with three items still counts as one customer outcome. | [DuckDB order pipeline](https://github.com/lambert-tan/olist-negative-review-prediction/blob/main/sql/01_build_master_orders.sql) |
+| Portfolio backtesting in Python | I compared three stock-ranking models over 67 quarters and measured how much of the return advantage survived the cost of rebalancing. | [Executed backtest notebook](https://github.com/lambert-tan/factor-investing-backtest/blob/main/research.ipynb) |
 | Customer segmentation and model validation | Use Python to identify order patterns, then evaluate how well risk scores concentrate negative reviews within a service team’s review capacity. | [Clustering notebook](https://github.com/lambert-tan/olist-negative-review-prediction/blob/main/notebooks/02_clustering.ipynb) · [Score validation](https://github.com/lambert-tan/olist-negative-review-prediction/blob/main/docs/model_validation_report.md) |
 | Statistical modelling and communication | Estimate how listing characteristics relate to asking price, build a Tableau view for exploring comparable properties, and explain the estimates in a short memo for hosts. | [Tableau dashboard](https://public.tableau.com/views/Toronto_Airbnb_Pricing_Analytics/Dashboard01MarketPulse) · [Pricing memo](https://github.com/lambert-tan/toronto-airbnb-pricing-analytics/blob/main/reports/business_memo.md) |
 | Operational planning | Simulate the same nights under two transfer policies to isolate the effect of bed availability on unmet demand. | [Python sensitivity analysis](https://github.com/lambert-tan/toronto-warming-centre-optimization/blob/main/notebooks/warming_centre_end_to_end.ipynb) |
+| Mobile development | I use React Native, Expo and TypeScript to build CanadaGo’s walking directions and the postcard collection that records each discovery. | [CanadaGo project overview](#canadago) |
 
 ## 📂 Selected projects
 
