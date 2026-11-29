@@ -23,9 +23,9 @@ Outside my analytics work, I’m building [CanadaGo](#canadago), a mobile app fo
 
 ### 📱 CanadaGo · Mobile app in development
 
-Sometimes I have twenty minutes for a walk and want to see a different part of Toronto. With CanadaGo, you pick how long you want to walk and the app takes you on a mystery trip. You get directions along the way, but the destination stays hidden until you arrive. Once there, you can check in, collect a stamp and keep a postcard from the walk in your trip journal.
+I started building CanadaGo because I kept taking the same walks around Toronto. You choose how much time you have and what sounds good that day, maybe a café or somewhere with a view. An arrow guides you through the neighbourhood, and the app reveals the place when you arrive.
 
-I’m building it with **React Native, Expo and TypeScript**. On the High Park route, the app checks two GPS readings near the destination before revealing it, so a stray reading won’t spoil the surprise. I’m also designing the community side around what happens after a walk, when you can share a discovery and hear from other people who’ve been there.
+Each walk adds a postcard to your collection. I’m building CanadaGo with **React Native, Expo and TypeScript**, with pixel-art streets and a route map inspired by old paper maps.
 
 ### 📈 Testing a quarterly stock-picking strategy
 
